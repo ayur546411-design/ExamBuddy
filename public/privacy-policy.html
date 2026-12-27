@@ -63,7 +63,7 @@
     <div class="container">
       <div class="badge-tag">Legal & Compliance</div>
       <h1 style="font-size: clamp(2.2rem, 4vw, 3rem); margin-bottom: 12px;">ExamBuddy Privacy Policy</h1>
-      <p style="color: var(--text-muted); font-size: 1rem;">Last Updated & Effective Date: March 2026</p>
+      <p style="color: var(--text-muted); font-size: 1rem;">Last Updated & Effective Date: December 2026</p>
     </div>
   </div>
 
@@ -77,7 +77,7 @@
         <li><a href="#intro" class="active">1. Introduction</a></li>
         <li><a href="#info-collection">2. Information We Collect</a></li>
         <li><a href="#app-permissions">3. Device Permissions</a></li>
-        <li><a href="#admob-ads">4. Advertising & Google AdMob</a></li>
+        <li><a href="#admob-ads">4. Advertising (Google AdMob & Start.io)</a></li>
         <li><a href="#third-party">5. Third-Party Services</a></li>
         <li><a href="#data-storage">6. Offline Storage & Security</a></li>
         <li><a href="#children">7. Children's Privacy</a></li>
@@ -132,18 +132,21 @@
       </section>
 
       <section id="admob-ads">
-        <h2>4. Advertising & Google AdMob Compliance</h2>
+        <h2>4. Advertising (Google AdMob & Start.io)</h2>
         <p>
-          To keep ExamBuddy 100% free for all students, we display non-intrusive advertisements served through <strong>Google AdMob</strong> (Google Mobile Ads SDK).
+          To keep ExamBuddy 100% free for all students, we display non-intrusive advertisements served through <strong>Google AdMob</strong> (Google Mobile Ads SDK). From app version 10.5.1, <strong>Start.io</strong> may show an ad when AdMob has none available.
         </p>
         <p>
           Google AdMob and its advertising partners may collect and process pseudonymous identifiers, such as the Android Google Advertising ID (GAID), device information, and IP addresses, to serve contextual or personalized advertisements in accordance with Google's Advertising Policies.
         </p>
         <p>
+          When the Start.io SDK is used, Start.io may collect your Advertising ID, IP address, approximate location derived from sources such as your IP address, device and network details (such as device model, carrier, Wi-Fi and connection information), device sensor data, information about installed apps, language and time zone, and how you interact with ads. Start.io may share this data with its own advertising and data partners, as described in the <a href="https://www.start.io/policy/privacy-policy/" target="_blank" rel="noopener" style="color: var(--primary-light);">Start.io Privacy Policy</a>. ExamBuddy asks Start.io for non-personalized ads and does not send it your name, department or study activity. To opt out of Start.io's data collection, email <a href="mailto:privacy@start.io" style="color: var(--primary-light);">privacy@start.io</a>.
+        </p>
+        <p>
           You can manage or reset your advertising identifier and opt out of personalized ads at any time via your device settings: <code>Settings &gt; Google &gt; Ads &gt; Reset Advertising ID / Delete Advertising ID</code>.
         </p>
         <div style="background: rgba(99, 102, 241, 0.1); border-left: 3px solid var(--primary-light); padding: 14px 18px; border-radius: var(--radius-sm); margin: 16px 0;">
-          <strong>Authorized Digital Seller (app-ads.txt):</strong> ExamBuddy strictly hosts an official AdMob <code>app-ads.txt</code> record on our domain at <a href="https://exambuddy.info/app-ads.txt" style="color: var(--secondary-light);">https://exambuddy.info/app-ads.txt</a> for advertiser verification.
+          <strong>Authorized Digital Seller (app-ads.txt):</strong> ExamBuddy hosts an <code>app-ads.txt</code> record listing its authorized ad sellers on our domain at <a href="https://exambuddy.info/app-ads.txt" style="color: var(--secondary-light);">https://exambuddy.info/app-ads.txt</a> for advertiser verification.
         </div>
       </section>
 
@@ -155,6 +158,7 @@
         <ul>
           <li><strong>Google Play Services:</strong> Core Android runtime APIs and in-app updates.</li>
           <li><strong>Google AdMob:</strong> Mobile advertisement delivery (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener" style="color: var(--primary-light);">Google Privacy Policy</a>).</li>
+          <li><strong>Start.io:</strong> Mobile advertisement delivery when AdMob has no ad (<a href="https://www.start.io/policy/privacy-policy/" target="_blank" rel="noopener" style="color: var(--primary-light);">Start.io Privacy Policy</a>).</li>
           <li><strong>Firebase (Analytics / Crashlytics / Cloud Messaging):</strong> Performance monitoring and notification delivery.</li>
         </ul>
       </section>
@@ -165,7 +169,7 @@
           ExamBuddy implements local caching (SQLite / SharedPreferences) on your device so that previously viewed notes, syllabus outlines, and attendance records remain available even when offline on campus.
         </p>
         <p>
-          We employ industry-standard encryption (HTTPS/TLS) for all data in transit between the app and backend servers. We do not sell, rent, or trade your personal data to any third-party data brokers.
+          We employ industry-standard encryption (HTTPS/TLS) for all data in transit between the app and backend servers. We do not sell, rent, or trade your personal data to any third-party data brokers. Our advertising partners collect data through their own SDKs, as described in section 4.
         </p>
       </section>
 
